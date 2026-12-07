@@ -1,0 +1,6 @@
+{
+  "name": "TrayHide — Minimal Windows 11 Minimize-to-Tray Utility",
+  "description": "Interactive Windows 11 minimize-to-tray desktop simulator and complete C# .NET 8 Win32 P/Invoke Visual Studio solution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
